@@ -1,0 +1,14 @@
+# Add to your Nav2 params (local or global costmap) to consume the traversability grid.
+local_costmap:
+  local_costmap:
+    ros__parameters:
+      plugins: ["traversability_layer", "inflation_layer"]
+      traversability_layer:
+        plugin: "nav2_costmap_2d::StaticLayer"
+        map_topic: /traversability_mapping/costmap
+        subscribe_to_updates: true
+        map_subscribe_transient_local: true
+      inflation_layer:
+        plugin: "nav2_costmap_2d::InflationLayer"
+        inflation_radius: 0.45
+        cost_scaling_factor: 3.0
