@@ -1,0 +1,5 @@
+variant: vits14
+short_side: 448
+intermediate_layers: []
+dtype: float16
+device: cuda

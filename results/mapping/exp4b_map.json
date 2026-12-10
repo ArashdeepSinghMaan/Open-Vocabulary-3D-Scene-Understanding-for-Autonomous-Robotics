@@ -1,0 +1,542 @@
+[
+  {
+    "world": 50,
+    "source": "Similarity fusion (learned)",
+    "fusion": "latest",
+    "map_mIoU": 0.5826338577063144,
+    "map_acc": 0.9394146311182843,
+    "observed_cells": 32219,
+    "single_frame_mIoU": 0.553345527376097
+  },
+  {
+    "world": 50,
+    "source": "Similarity fusion (learned)",
+    "fusion": "majority",
+    "map_mIoU": 0.5485060690933447,
+    "map_acc": 0.9302275055091717,
+    "observed_cells": 32219,
+    "single_frame_mIoU": 0.553345527376097
+  },
+  {
+    "world": 50,
+    "source": "Similarity fusion (learned)",
+    "fusion": "confidence_weighted",
+    "map_mIoU": 0.5688231862681037,
+    "map_acc": 0.9360936093609361,
+    "observed_cells": 32219,
+    "single_frame_mIoU": 0.553345527376097
+  },
+  {
+    "world": 50,
+    "source": "Similarity fusion (learned)",
+    "fusion": "bayesian",
+    "map_mIoU": 0.5708725228430906,
+    "map_acc": 0.9366833235047642,
+    "observed_cells": 32219,
+    "single_frame_mIoU": 0.553345527376097
+  },
+  {
+    "world": 50,
+    "source": "Cross-attention fusion",
+    "fusion": "latest",
+    "map_mIoU": 0.6124660086702456,
+    "map_acc": 0.9446910208262206,
+    "observed_cells": 32219,
+    "single_frame_mIoU": 0.5670873291365434
+  },
+  {
+    "world": 50,
+    "source": "Cross-attention fusion",
+    "fusion": "majority",
+    "map_mIoU": 0.576123978769996,
+    "map_acc": 0.9355970079766598,
+    "observed_cells": 32219,
+    "single_frame_mIoU": 0.5670873291365434
+  },
+  {
+    "world": 50,
+    "source": "Cross-attention fusion",
+    "fusion": "confidence_weighted",
+    "map_mIoU": 0.5997377674836049,
+    "map_acc": 0.9417734876935969,
+    "observed_cells": 32219,
+    "single_frame_mIoU": 0.5670873291365434
+  },
+  {
+    "world": 50,
+    "source": "Cross-attention fusion",
+    "fusion": "bayesian",
+    "map_mIoU": 0.598673627524035,
+    "map_acc": 0.9414941494149415,
+    "observed_cells": 32219,
+    "single_frame_mIoU": 0.5670873291365434
+  },
+  {
+    "world": 50,
+    "source": "DINOv2 only",
+    "fusion": "latest",
+    "map_mIoU": 0.49510898032559975,
+    "map_acc": 0.9150190881157081,
+    "observed_cells": 32219,
+    "single_frame_mIoU": 0.47738753166680764
+  },
+  {
+    "world": 50,
+    "source": "DINOv2 only",
+    "fusion": "majority",
+    "map_mIoU": 0.4688808166931411,
+    "map_acc": 0.9124429684347745,
+    "observed_cells": 32219,
+    "single_frame_mIoU": 0.47738753166680764
+  },
+  {
+    "world": 50,
+    "source": "DINOv2 only",
+    "fusion": "confidence_weighted",
+    "map_mIoU": 0.49732984796173063,
+    "map_acc": 0.9207300040348863,
+    "observed_cells": 32219,
+    "single_frame_mIoU": 0.47738753166680764
+  },
+  {
+    "world": 50,
+    "source": "DINOv2 only",
+    "fusion": "bayesian",
+    "map_mIoU": 0.501496982621104,
+    "map_acc": 0.9207610416214035,
+    "observed_cells": 32219,
+    "single_frame_mIoU": 0.47738753166680764
+  },
+  {
+    "world": 50,
+    "source": "CLIP only (zero-shot)",
+    "fusion": "latest",
+    "map_mIoU": 0.4347057240888102,
+    "map_acc": 0.8837332009062975,
+    "observed_cells": 32219,
+    "single_frame_mIoU": 0.39746764846628063
+  },
+  {
+    "world": 50,
+    "source": "CLIP only (zero-shot)",
+    "fusion": "majority",
+    "map_mIoU": 0.3739027342700358,
+    "map_acc": 0.8593686954902386,
+    "observed_cells": 32219,
+    "single_frame_mIoU": 0.39746764846628063
+  },
+  {
+    "world": 50,
+    "source": "CLIP only (zero-shot)",
+    "fusion": "confidence_weighted",
+    "map_mIoU": 0.4019553638492115,
+    "map_acc": 0.8739563611533567,
+    "observed_cells": 32219,
+    "single_frame_mIoU": 0.39746764846628063
+  },
+  {
+    "world": 50,
+    "source": "CLIP only (zero-shot)",
+    "fusion": "bayesian",
+    "map_mIoU": 0.39934212614606734,
+    "map_acc": 0.8720941059623204,
+    "observed_cells": 32219,
+    "single_frame_mIoU": 0.39746764846628063
+  },
+  {
+    "world": 50,
+    "source": "Oracle (GT labels)",
+    "fusion": "latest",
+    "map_mIoU": 0.8695635042555564,
+    "map_acc": 0.9811291473974983,
+    "observed_cells": 32219,
+    "single_frame_mIoU": null
+  },
+  {
+    "world": 50,
+    "source": "Oracle (GT labels)",
+    "fusion": "majority",
+    "map_mIoU": 0.856710402203186,
+    "map_acc": 0.979608305658152,
+    "observed_cells": 32219,
+    "single_frame_mIoU": null
+  },
+  {
+    "world": 50,
+    "source": "Oracle (GT labels)",
+    "fusion": "confidence_weighted",
+    "map_mIoU": 0.8520604642758518,
+    "map_acc": 0.9788323659952202,
+    "observed_cells": 32219,
+    "single_frame_mIoU": null
+  },
+  {
+    "world": 50,
+    "source": "Oracle (GT labels)",
+    "fusion": "bayesian",
+    "map_mIoU": 0.8519867471426974,
+    "map_acc": 0.9784599149570129,
+    "observed_cells": 32219,
+    "single_frame_mIoU": null
+  },
+  {
+    "world": 51,
+    "source": "Similarity fusion (learned)",
+    "fusion": "latest",
+    "map_mIoU": 0.5114887945421174,
+    "map_acc": 0.9114449645175902,
+    "observed_cells": 39738,
+    "single_frame_mIoU": 0.5729817960646024
+  },
+  {
+    "world": 51,
+    "source": "Similarity fusion (learned)",
+    "fusion": "majority",
+    "map_mIoU": 0.5075626556030266,
+    "map_acc": 0.9169308973778247,
+    "observed_cells": 39738,
+    "single_frame_mIoU": 0.5729817960646024
+  },
+  {
+    "world": 51,
+    "source": "Similarity fusion (learned)",
+    "fusion": "confidence_weighted",
+    "map_mIoU": 0.5641321536101187,
+    "map_acc": 0.9349740802254769,
+    "observed_cells": 39738,
+    "single_frame_mIoU": 0.5729817960646024
+  },
+  {
+    "world": 51,
+    "source": "Similarity fusion (learned)",
+    "fusion": "bayesian",
+    "map_mIoU": 0.5746734059735945,
+    "map_acc": 0.935980673410841,
+    "observed_cells": 39738,
+    "single_frame_mIoU": 0.5729817960646024
+  },
+  {
+    "world": 51,
+    "source": "Cross-attention fusion",
+    "fusion": "latest",
+    "map_mIoU": 0.5445668980609492,
+    "map_acc": 0.9216870501786703,
+    "observed_cells": 39738,
+    "single_frame_mIoU": 0.5956227877506012
+  },
+  {
+    "world": 51,
+    "source": "Cross-attention fusion",
+    "fusion": "majority",
+    "map_mIoU": 0.5498911422860092,
+    "map_acc": 0.9297901253208516,
+    "observed_cells": 39738,
+    "single_frame_mIoU": 0.5956227877506012
+  },
+  {
+    "world": 51,
+    "source": "Cross-attention fusion",
+    "fusion": "confidence_weighted",
+    "map_mIoU": 0.5948155771000264,
+    "map_acc": 0.9434294629825356,
+    "observed_cells": 39738,
+    "single_frame_mIoU": 0.5956227877506012
+  },
+  {
+    "world": 51,
+    "source": "Cross-attention fusion",
+    "fusion": "bayesian",
+    "map_mIoU": 0.5951560103222339,
+    "map_acc": 0.9430268257083899,
+    "observed_cells": 39738,
+    "single_frame_mIoU": 0.5956227877506012
+  },
+  {
+    "world": 51,
+    "source": "DINOv2 only",
+    "fusion": "latest",
+    "map_mIoU": 0.3893998946670051,
+    "map_acc": 0.8639086013387689,
+    "observed_cells": 39738,
+    "single_frame_mIoU": 0.4613169221443515
+  },
+  {
+    "world": 51,
+    "source": "DINOv2 only",
+    "fusion": "majority",
+    "map_mIoU": 0.3749345573432589,
+    "map_acc": 0.8693190397101012,
+    "observed_cells": 39738,
+    "single_frame_mIoU": 0.4613169221443515
+  },
+  {
+    "world": 51,
+    "source": "DINOv2 only",
+    "fusion": "confidence_weighted",
+    "map_mIoU": 0.4170629679655028,
+    "map_acc": 0.8920932105289647,
+    "observed_cells": 39738,
+    "single_frame_mIoU": 0.4613169221443515
+  },
+  {
+    "world": 51,
+    "source": "DINOv2 only",
+    "fusion": "bayesian",
+    "map_mIoU": 0.42409155798374154,
+    "map_acc": 0.8940560672404247,
+    "observed_cells": 39738,
+    "single_frame_mIoU": 0.4613169221443515
+  },
+  {
+    "world": 51,
+    "source": "CLIP only (zero-shot)",
+    "fusion": "latest",
+    "map_mIoU": 0.41381886791725137,
+    "map_acc": 0.8750062912074085,
+    "observed_cells": 39738,
+    "single_frame_mIoU": 0.4558874359332687
+  },
+  {
+    "world": 51,
+    "source": "CLIP only (zero-shot)",
+    "fusion": "majority",
+    "map_mIoU": 0.39784547622643496,
+    "map_acc": 0.8674820071468116,
+    "observed_cells": 39738,
+    "single_frame_mIoU": 0.4558874359332687
+  },
+  {
+    "world": 51,
+    "source": "CLIP only (zero-shot)",
+    "fusion": "confidence_weighted",
+    "map_mIoU": 0.4611007210047984,
+    "map_acc": 0.8929739795661583,
+    "observed_cells": 39738,
+    "single_frame_mIoU": 0.4558874359332687
+  },
+  {
+    "world": 51,
+    "source": "CLIP only (zero-shot)",
+    "fusion": "bayesian",
+    "map_mIoU": 0.46140761662869917,
+    "map_acc": 0.8910111228546983,
+    "observed_cells": 39738,
+    "single_frame_mIoU": 0.4558874359332687
+  },
+  {
+    "world": 51,
+    "source": "Oracle (GT labels)",
+    "fusion": "latest",
+    "map_mIoU": 0.8566977742358012,
+    "map_acc": 0.9841461573305149,
+    "observed_cells": 39738,
+    "single_frame_mIoU": null
+  },
+  {
+    "world": 51,
+    "source": "Oracle (GT labels)",
+    "fusion": "majority",
+    "map_mIoU": 0.8571903650059067,
+    "map_acc": 0.9850520911973426,
+    "observed_cells": 39738,
+    "single_frame_mIoU": null
+  },
+  {
+    "world": 51,
+    "source": "Oracle (GT labels)",
+    "fusion": "confidence_weighted",
+    "map_mIoU": 0.857589713903693,
+    "map_acc": 0.9842468166490513,
+    "observed_cells": 39738,
+    "single_frame_mIoU": null
+  },
+  {
+    "world": 51,
+    "source": "Oracle (GT labels)",
+    "fusion": "bayesian",
+    "map_mIoU": 0.8550628627327068,
+    "map_acc": 0.983919673863808,
+    "observed_cells": 39738,
+    "single_frame_mIoU": null
+  },
+  {
+    "world": 52,
+    "source": "Similarity fusion (learned)",
+    "fusion": "latest",
+    "map_mIoU": 0.5641073562935239,
+    "map_acc": 0.9217002842832002,
+    "observed_cells": 36935,
+    "single_frame_mIoU": 0.5546912868591695
+  },
+  {
+    "world": 52,
+    "source": "Similarity fusion (learned)",
+    "fusion": "majority",
+    "map_mIoU": 0.5189434132646409,
+    "map_acc": 0.9114390144849059,
+    "observed_cells": 36935,
+    "single_frame_mIoU": 0.5546912868591695
+  },
+  {
+    "world": 52,
+    "source": "Similarity fusion (learned)",
+    "fusion": "confidence_weighted",
+    "map_mIoU": 0.5497571219087978,
+    "map_acc": 0.9220793285501557,
+    "observed_cells": 36935,
+    "single_frame_mIoU": 0.5546912868591695
+  },
+  {
+    "world": 52,
+    "source": "Similarity fusion (learned)",
+    "fusion": "bayesian",
+    "map_mIoU": 0.5535754950646234,
+    "map_acc": 0.9222417760931366,
+    "observed_cells": 36935,
+    "single_frame_mIoU": 0.5546912868591695
+  },
+  {
+    "world": 52,
+    "source": "Cross-attention fusion",
+    "fusion": "latest",
+    "map_mIoU": 0.5776428095027122,
+    "map_acc": 0.9238933261134425,
+    "observed_cells": 36935,
+    "single_frame_mIoU": 0.5602930604613389
+  },
+  {
+    "world": 52,
+    "source": "Cross-attention fusion",
+    "fusion": "majority",
+    "map_mIoU": 0.5245836667392003,
+    "map_acc": 0.9089481521591986,
+    "observed_cells": 36935,
+    "single_frame_mIoU": 0.5602930604613389
+  },
+  {
+    "world": 52,
+    "source": "Cross-attention fusion",
+    "fusion": "confidence_weighted",
+    "map_mIoU": 0.5665015092509547,
+    "map_acc": 0.9214836875592257,
+    "observed_cells": 36935,
+    "single_frame_mIoU": 0.5602930604613389
+  },
+  {
+    "world": 52,
+    "source": "Cross-attention fusion",
+    "fusion": "bayesian",
+    "map_mIoU": 0.5665997055859671,
+    "map_acc": 0.9213212400162447,
+    "observed_cells": 36935,
+    "single_frame_mIoU": 0.5602930604613389
+  },
+  {
+    "world": 52,
+    "source": "DINOv2 only",
+    "fusion": "latest",
+    "map_mIoU": 0.4389378206461738,
+    "map_acc": 0.8775416271828889,
+    "observed_cells": 36935,
+    "single_frame_mIoU": 0.44646478764394626
+  },
+  {
+    "world": 52,
+    "source": "DINOv2 only",
+    "fusion": "majority",
+    "map_mIoU": 0.3765097927272198,
+    "map_acc": 0.8582915933396508,
+    "observed_cells": 36935,
+    "single_frame_mIoU": 0.44646478764394626
+  },
+  {
+    "world": 52,
+    "source": "DINOv2 only",
+    "fusion": "confidence_weighted",
+    "map_mIoU": 0.4020114320782594,
+    "map_acc": 0.8646270475159064,
+    "observed_cells": 36935,
+    "single_frame_mIoU": 0.44646478764394626
+  },
+  {
+    "world": 52,
+    "source": "DINOv2 only",
+    "fusion": "bayesian",
+    "map_mIoU": 0.4099585326049616,
+    "map_acc": 0.867957222147015,
+    "observed_cells": 36935,
+    "single_frame_mIoU": 0.44646478764394626
+  },
+  {
+    "world": 52,
+    "source": "CLIP only (zero-shot)",
+    "fusion": "latest",
+    "map_mIoU": 0.3834435637974042,
+    "map_acc": 0.8502233653715987,
+    "observed_cells": 36935,
+    "single_frame_mIoU": 0.3871208605459826
+  },
+  {
+    "world": 52,
+    "source": "CLIP only (zero-shot)",
+    "fusion": "majority",
+    "map_mIoU": 0.2969150003122195,
+    "map_acc": 0.818221199404359,
+    "observed_cells": 36935,
+    "single_frame_mIoU": 0.3871208605459826
+  },
+  {
+    "world": 52,
+    "source": "CLIP only (zero-shot)",
+    "fusion": "confidence_weighted",
+    "map_mIoU": 0.3376825667260867,
+    "map_acc": 0.8375524570190875,
+    "observed_cells": 36935,
+    "single_frame_mIoU": 0.3871208605459826
+  },
+  {
+    "world": 52,
+    "source": "CLIP only (zero-shot)",
+    "fusion": "bayesian",
+    "map_mIoU": 0.33287817795502683,
+    "map_acc": 0.8351428184648707,
+    "observed_cells": 36935,
+    "single_frame_mIoU": 0.3871208605459826
+  },
+  {
+    "world": 52,
+    "source": "Oracle (GT labels)",
+    "fusion": "latest",
+    "map_mIoU": 0.8811005548552493,
+    "map_acc": 0.9798023554893732,
+    "observed_cells": 36935,
+    "single_frame_mIoU": null
+  },
+  {
+    "world": 52,
+    "source": "Oracle (GT labels)",
+    "fusion": "majority",
+    "map_mIoU": 0.8792269512614159,
+    "map_acc": 0.9796128333558954,
+    "observed_cells": 36935,
+    "single_frame_mIoU": null
+  },
+  {
+    "world": 52,
+    "source": "Oracle (GT labels)",
+    "fusion": "confidence_weighted",
+    "map_mIoU": 0.8723780250814459,
+    "map_acc": 0.9786110735075132,
+    "observed_cells": 36935,
+    "single_frame_mIoU": null
+  },
+  {
+    "world": 52,
+    "source": "Oracle (GT labels)",
+    "fusion": "bayesian",
+    "map_mIoU": 0.8715156302953466,
+    "map_acc": 0.9782591038310545,
+    "observed_cells": 36935,
+    "single_frame_mIoU": null
+  }
+]

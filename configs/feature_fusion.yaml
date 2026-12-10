@@ -1,0 +1,11 @@
+method: cross_attention
+d_model: 128
+n_heads: 4
+n_layers: 1
+n_self_layers: 0
+train:
+  steps: 400
+  batch_frames: 8
+  lr: 0.002
+  weight_decay: 0.0001
+  loss: soft_cross_entropy_over_prompt_cosine

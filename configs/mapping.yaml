@@ -1,0 +1,17 @@
+resolution: 0.1
+fusion_rule: bayesian
+bayesian:
+  p_min: 0.02
+  gamma: 1.0
+  decay: 1.0
+depth_stride: 2
+max_depth: 8.0
+traversability:
+  max_slope_deg: 25.0
+  max_step: 0.15
+  max_roughness: 0.06
+  max_depression: 0.12
+  footprint: 0.3
+  ground_window: 1.5
+  lethal_threshold: 0.5
+  combine: prob_or

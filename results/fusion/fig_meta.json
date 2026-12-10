@@ -1,0 +1,14 @@
+{
+  "best_trained_at_max_labels": [
+    "Similarity fusion (learned)",
+    0.6907115843937016
+  ],
+  "columns": [
+    "RGB",
+    "GT",
+    "CLIP only (zero-shot)",
+    "DINOv2 only (linear probe)",
+    "Similarity fusion (learned)",
+    "Cross-attention"
+  ]
+}

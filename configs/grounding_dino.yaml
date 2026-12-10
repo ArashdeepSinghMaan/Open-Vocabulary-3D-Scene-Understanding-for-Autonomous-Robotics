@@ -1,0 +1,5 @@
+config: third_party/GroundingDINO/groundingdino/config/GroundingDINO_SwinT_OGC.py
+checkpoint: checkpoints/groundingdino_swint_ogc.pth
+box_threshold: 0.3
+text_threshold: 0.25
+nms_iou: 0.5

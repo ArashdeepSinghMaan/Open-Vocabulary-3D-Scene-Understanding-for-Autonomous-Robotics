@@ -1,0 +1,4 @@
+model: ViT-B/16
+dense_mode: maskclip_value_path
+templates: TERRAIN_TEMPLATES
+device: cuda

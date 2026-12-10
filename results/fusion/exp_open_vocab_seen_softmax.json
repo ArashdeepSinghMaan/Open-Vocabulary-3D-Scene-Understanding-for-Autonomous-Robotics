@@ -1,0 +1,191 @@
+[
+  {
+    "held_out": "mud",
+    "method": "CLIP only (zero-shot)",
+    "training_loss": "-",
+    "unseen_iou": 0.7133010132573582,
+    "unseen_recall": 0.7949300643344109,
+    "mIoU_seen": 0.5854790314254414,
+    "mIoU_all": 0.5996814738512098
+  },
+  {
+    "held_out": "mud",
+    "method": "Linear fusion",
+    "training_loss": "all-prompt softmax",
+    "unseen_iou": 0.0,
+    "unseen_recall": 0.0,
+    "mIoU_seen": 0.6355032055857319,
+    "mIoU_all": 0.5648917382984283
+  },
+  {
+    "held_out": "mud",
+    "method": "Linear fusion",
+    "training_loss": "seen-vocabulary softmax",
+    "unseen_iou": 0.16377694920023791,
+    "unseen_recall": 0.1639279198540473,
+    "mIoU_seen": 0.641230998320061,
+    "mIoU_all": 0.5881805484178586
+  },
+  {
+    "held_out": "mud",
+    "method": "Similarity fusion (learned)",
+    "training_loss": "all-prompt softmax",
+    "unseen_iou": 0.027410940050571327,
+    "unseen_recall": 0.027410940050571327,
+    "mIoU_seen": 0.6488022086836248,
+    "mIoU_all": 0.5797587343910633
+  },
+  {
+    "held_out": "mud",
+    "method": "Similarity fusion (learned)",
+    "training_loss": "seen-vocabulary softmax",
+    "unseen_iou": 0.0006592970485255429,
+    "unseen_recall": 0.0006593476938834299,
+    "mIoU_seen": 0.6479879149719865,
+    "mIoU_all": 0.5760625129804908
+  },
+  {
+    "held_out": "mud",
+    "method": "Cross-attention",
+    "training_loss": "all-prompt softmax",
+    "unseen_iou": 0.0,
+    "unseen_recall": 0.0,
+    "mIoU_seen": 0.6290853175591369,
+    "mIoU_all": 0.559186948941455
+  },
+  {
+    "held_out": "mud",
+    "method": "Cross-attention",
+    "training_loss": "seen-vocabulary softmax",
+    "unseen_iou": 0.0,
+    "unseen_recall": 0.0,
+    "mIoU_seen": 0.6287644871851628,
+    "mIoU_all": 0.5589017663868113
+  },
+  {
+    "held_out": "water",
+    "method": "CLIP only (zero-shot)",
+    "training_loss": "-",
+    "unseen_iou": 0.7811836692363536,
+    "unseen_recall": 0.8036938769703522,
+    "mIoU_seen": 0.576993699428067,
+    "mIoU_all": 0.5996814738512098
+  },
+  {
+    "held_out": "water",
+    "method": "Linear fusion",
+    "training_loss": "all-prompt softmax",
+    "unseen_iou": 0.002034370909918625,
+    "unseen_recall": 0.002034370909918625,
+    "mIoU_seen": 0.5808532779103426,
+    "mIoU_all": 0.5165400660214066
+  },
+  {
+    "held_out": "water",
+    "method": "Linear fusion",
+    "training_loss": "seen-vocabulary softmax",
+    "unseen_iou": 0.24621225872814184,
+    "unseen_recall": 0.28944616741592216,
+    "mIoU_seen": 0.5849815538581968,
+    "mIoU_all": 0.5473405210659686
+  },
+  {
+    "held_out": "water",
+    "method": "Similarity fusion (learned)",
+    "training_loss": "all-prompt softmax",
+    "unseen_iou": 0.0027954817048881806,
+    "unseen_recall": 0.0027954817048881806,
+    "mIoU_seen": 0.6125129128586864,
+    "mIoU_all": 0.5447665316193755
+  },
+  {
+    "held_out": "water",
+    "method": "Similarity fusion (learned)",
+    "training_loss": "seen-vocabulary softmax",
+    "unseen_iou": 0.42465971669033353,
+    "unseen_recall": 0.43608091959255674,
+    "mIoU_seen": 0.6289880277355433,
+    "mIoU_all": 0.6062848820638533
+  },
+  {
+    "held_out": "water",
+    "method": "Cross-attention",
+    "training_loss": "all-prompt softmax",
+    "unseen_iou": 0.0,
+    "unseen_recall": 0.0,
+    "mIoU_seen": 0.5720659697704422,
+    "mIoU_all": 0.508503084240393
+  },
+  {
+    "held_out": "water",
+    "method": "Cross-attention",
+    "training_loss": "seen-vocabulary softmax",
+    "unseen_iou": 0.008914176348828259,
+    "unseen_recall": 0.00914399931713424,
+    "mIoU_seen": 0.56575950285506,
+    "mIoU_all": 0.5038877999099232
+  },
+  {
+    "held_out": "rubble",
+    "method": "CLIP only (zero-shot)",
+    "training_loss": "-",
+    "unseen_iou": 0.05409260565333503,
+    "unseen_recall": 0.05827414287665619,
+    "mIoU_seen": 0.6678800823759443,
+    "mIoU_all": 0.5996814738512098
+  },
+  {
+    "held_out": "rubble",
+    "method": "Linear fusion",
+    "training_loss": "all-prompt softmax",
+    "unseen_iou": 0.0,
+    "unseen_recall": 0.0,
+    "mIoU_seen": 0.6692431454653983,
+    "mIoU_all": 0.594882795969243
+  },
+  {
+    "held_out": "rubble",
+    "method": "Linear fusion",
+    "training_loss": "seen-vocabulary softmax",
+    "unseen_iou": 0.008266653413514902,
+    "unseen_recall": 0.008520010927468924,
+    "mIoU_seen": 0.6692485283873966,
+    "mIoU_all": 0.595806097834743
+  },
+  {
+    "held_out": "rubble",
+    "method": "Similarity fusion (learned)",
+    "training_loss": "all-prompt softmax",
+    "unseen_iou": 0.0,
+    "unseen_recall": 0.0,
+    "mIoU_seen": 0.6918579952325212,
+    "mIoU_all": 0.61498488465113
+  },
+  {
+    "held_out": "rubble",
+    "method": "Similarity fusion (learned)",
+    "training_loss": "seen-vocabulary softmax",
+    "unseen_iou": 0.008989394725427995,
+    "unseen_recall": 0.009023698948231115,
+    "mIoU_seen": 0.6929801168594727,
+    "mIoU_all": 0.6169811477334677
+  },
+  {
+    "held_out": "rubble",
+    "method": "Cross-attention",
+    "training_loss": "all-prompt softmax",
+    "unseen_iou": 0.0,
+    "unseen_recall": 0.0,
+    "mIoU_seen": 0.6709653946477101,
+    "mIoU_all": 0.5964136841312978
+  },
+  {
+    "held_out": "rubble",
+    "method": "Cross-attention",
+    "training_loss": "seen-vocabulary softmax",
+    "unseen_iou": 0.0,
+    "unseen_recall": 0.0,
+    "mIoU_seen": 0.6694725107025702,
+    "mIoU_all": 0.5950866761800624
+  }
+]

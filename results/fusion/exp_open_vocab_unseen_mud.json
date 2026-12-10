@@ -1,0 +1,50 @@
+[
+  {
+    "method": "CLIP only (zero-shot)",
+    "mud_iou": 0.7133010132573582,
+    "mud_recall": 0.7949300643344109,
+    "mud_precision": 0.8741069228874107,
+    "mIoU_all": 0.5996814738512098,
+    "mIoU_seen": 0.5854790314254414
+  },
+  {
+    "method": "DINOv2 only (linear probe)",
+    "mud_iou": 0.0,
+    "mud_recall": 0.0,
+    "mud_precision": 0.0,
+    "mIoU_all": 0.45079732997098443,
+    "mIoU_seen": 0.5071469962173575
+  },
+  {
+    "method": "Linear fusion",
+    "mud_iou": 0.0,
+    "mud_recall": 0.0,
+    "mud_precision": 0.0,
+    "mIoU_all": 0.5648917382984283,
+    "mIoU_seen": 0.6355032055857319
+  },
+  {
+    "method": "Similarity fusion (training-free)",
+    "mud_iou": 0.7352846305477571,
+    "mud_recall": 0.7879781070959895,
+    "mud_precision": 0.9166281927172537,
+    "mIoU_all": 0.6034570477517045,
+    "mIoU_seen": 0.5869785999021979
+  },
+  {
+    "method": "Similarity fusion (learned)",
+    "mud_iou": 0.027410940050571327,
+    "mud_recall": 0.027410940050571327,
+    "mud_precision": 0.9988336832283649,
+    "mIoU_all": 0.5797587343910633,
+    "mIoU_seen": 0.6488022086836248
+  },
+  {
+    "method": "Cross-attention",
+    "mud_iou": 0.0,
+    "mud_recall": 0.0,
+    "mud_precision": 0.0,
+    "mIoU_all": 0.559186948941455,
+    "mIoU_seen": 0.6290853175591369
+  }
+]

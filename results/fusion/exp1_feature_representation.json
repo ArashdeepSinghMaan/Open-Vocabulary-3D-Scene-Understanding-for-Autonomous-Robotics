@@ -1,0 +1,21 @@
+{
+  "DINOv2-proxy (dense appearance)": {
+    "dim": 64,
+    "linear_probe_acc": 0.9376501168032113,
+    "linear_probe_macro_f1": 0.7393180640620898,
+    "knn10_acc": 0.9172506827229955
+  },
+  "CLIP-proxy (language-aligned, upsampled)": {
+    "dim": 64,
+    "linear_probe_acc": 0.9102753923600829,
+    "linear_probe_macro_f1": 0.6667258422681125,
+    "knn10_acc": 0.894811305234758
+  },
+  "Concatenation [DINOv2 ; CLIP]": {
+    "dim": 128,
+    "linear_probe_acc": 0.9457440858092324,
+    "linear_probe_macro_f1": 0.7566274870563193,
+    "knn10_acc": 0.9165268318362781
+  },
+  "clip_proxy_zero_shot_cell_acc": 0.924812030075188
+}
