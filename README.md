@@ -9,6 +9,41 @@
 
 ---
 
+> **Status (Dec 2026):** the full framework is implemented and every experiment that can run without the
+> foundation-model weights has been run. Results are in **[RESULTS.md](RESULTS.md)**. Those numbers use a
+> procedural RGB-D terrain simulator and *proxy* backbones, because the model-weight hosts were unreachable from
+> the build machine. The real DINOv2 / CLIP / Grounding DINO / SAM 2 wrappers are implemented and are drop-in replacements.
+
+## Quick start
+
+```bash
+pip install -r requirements.txt
+python -m pytest tests                     # 19 unit tests (geometry, mapping, fusion, detector utils)
+python scripts/benchmark.py                # regenerate every result in results/ (~30 min, CPU, no downloads)
+python scripts/run_inference.py --backend proxy --synthetic-seed 50   # one synthetic frame -> labels + .ply
+
+# real foundation models (GPU + internet)
+python scripts/download_models.py --all
+python scripts/run_inference.py --backend foundation --rgb img.png --depth depth.png \
+       --fx 615 --fy 615 --cx 320 --cy 240 --detect
+```
+
+## Results at a glance (proxy backbones, synthetic held-out worlds; see RESULTS.md)
+
+| Question | Result |
+|---|---|
+| Does DINOv2 + CLIP fusion beat either alone? | Yes, given ≥32 labelled frames. Learned similarity fusion reaches **0.687 mIoU** vs. 0.600 (CLIP zero-shot) and 0.528 (DINO probe); boundary accuracy rises 0.62 → 0.75 |
+| Does cross-attention win? | No. 0.651–0.666 mIoU with 9–17× the parameters, and it needs the most labels |
+| Is open vocabulary preserved after training a fusion head? | **No.** Classes missing from training labels drop to ≈0 IoU. Training-free fusion keeps them (0.735 vs 0.713 zero-shot) |
+| 3-D projection accuracy | 0.5 cm median with exact pose; 4 cm with 0.5° / 2 cm pose noise; 1.2 cm rock-centroid error at ~6 m |
+| Semantic map (Bayesian temporal fusion) | 0.587 map mIoU (fused) vs. 0.445 DINO-only and 0.398 CLIP-only; oracle 0.860 |
+| Traversability F1 | geometric 0.36 · semantic 0.79 · naive OR 0.69 · **semantic-aware 0.74** (hazard recall 0.84 vs. 0.77 semantic-only) |
+| Fusion-head cost at real feature sizes | 5–15 ms on a 2-core CPU; ONNX ≤1e-5 deviation; INT8 / BF16 ≥98.7% label agreement |
+
+![label efficiency](results/fusion/fig_label_efficiency.png)
+
+---
+
 ## 1. Overview
 
 Autonomous mobile robots operating in unstructured environments must understand their surroundings beyond conventional object detection and predefined semantic classes.
@@ -576,7 +611,7 @@ The framework will investigate model selection, memory optimization, mixed preci
 
 ## 10. Repository Structure
 
-Proposed repository organization:
+Repository organization:
 
 ```text
 open-vocabulary-3d-robot-perception/
@@ -640,6 +675,13 @@ open-vocabulary-3d-robot-perception/
 │       ├── semantic_mapping/
 │       └── traversability_mapping/
 │
+├── simulation/                 # procedural RGB-D terrain benchmark + CPU proxy backbones
+│   ├── terrain_sim.py
+│   ├── raycast.c
+│   └── proxy_backbones.py
+│
+├── results/                    # JSON + figures from every experiment (see RESULTS.md)
+│
 ├── deployment/
 │   ├── onnx/
 │   ├── tensorrt/
@@ -650,7 +692,10 @@ open-vocabulary-3d-robot-perception/
 │   ├── feature_alignment/
 │   ├── open_vocabulary/
 │   ├── segmentation/
-│   └── mapping/
+│   ├── mapping/
+│   ├── deployment/
+│   ├── common.py
+│   └── make_report.py
 │
 ├── scripts/
 │   ├── download_models.py
@@ -673,16 +718,16 @@ The development will follow incremental milestones.
 
 | Phase | Development milestone | Status |
 |---|---|---|
-| 1 | Vision Transformer fundamentals | Planned |
-| 2 | DINOv2 feature extraction | Planned |
-| 3 | CLIP image-text alignment | Planned |
-| 4 | Grounding DINO + SAM 2 | Planned |
-| 5 | Custom feature fusion module | Planned |
-| 6 | Open-vocabulary terrain understanding | Planned |
-| 7 | 3D semantic-geometric mapping | Planned |
-| 8 | ROS 2 integration | Planned |
-| 9 | Traversability estimation | Planned |
-| 10 | TensorRT and Jetson deployment | Planned |
+| 1 | Vision Transformer fundamentals | Done: ViT/attention used throughout `models/` |
+| 2 | DINOv2 feature extraction | Implemented (`models/dinov2`); not run, weights unreachable |
+| 3 | CLIP image-text alignment | Implemented incl. dense MaskCLIP (`models/clip`); not run |
+| 4 | Grounding DINO + SAM 2 | Implemented + mask refinement; not run |
+| 5 | Custom feature fusion module | **Done + evaluated** (5 variants, Exp 1/3) |
+| 6 | Open-vocabulary terrain understanding | **Done + evaluated** (unseen-class study) |
+| 7 | 3D semantic-geometric mapping | **Done + evaluated** (Exp 4a/4b) |
+| 8 | ROS 2 integration | 3 packages written + launch/Nav2 config; not run on ROS |
+| 9 | Traversability estimation | **Done + evaluated** (geometric / semantic / semantic-aware) |
+| 10 | TensorRT and Jetson deployment | CPU / ONNX / INT8 measured; TensorRT & Jetson scripts not run |
 
 ---
 
@@ -762,5 +807,5 @@ The long-term goal is to bridge the gap between modern vision foundation models 
 
 </p>
 
-*Project development and experimental results will be documented incrementally.*
+*Experimental results: [RESULTS.md](RESULTS.md) · all tables: [results/RESULTS_TABLES.md](results/RESULTS_TABLES.md).*
 
